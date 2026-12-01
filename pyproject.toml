@@ -1,7 +1,7 @@
 [project]
-name = "advent-of-code-python"
+name = "advent-of-code"
 version = "0.0.0"
-description = "My Advent of Code solutions."
+description = "My Advent of Code solutions"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
@@ -57,11 +57,4 @@ fixable = ["ALL"]
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = [
     "FBT001",           # Ignore boolean positional arguments in tests
-]   
-
-[tool.uv]
-allow-insecure-host = [
-    "pypi.org",
-    "pypi.python.org",
-    "files.pythonhosted.org"
 ]
