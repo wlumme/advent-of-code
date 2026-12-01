@@ -13,6 +13,7 @@ dev = [
     "pytest-cov>=6.0.0",
     "ruff>=0.8.1",
     "pytest-benchmark>=5.1.0",
+    "pre-commit>=4.7.0",
 ]
 
 [tool.coverage.report]
@@ -42,6 +43,7 @@ unsafe-fixes = true
 select = ["ALL"]
 ignore = [
     "COM812",           # Ignore absence of trailing commas, causes conflicts with formatter
+    "CPY",              # Ignore copyright rules
     "D",                # Ignore docstring rules
     "INP001",           # Ignore missing `__init__.py`
     "ISC001",           # Ignore implicit string concatenation, causes conflicts with formatter

@@ -88,7 +88,6 @@ def get_max_area(red_xys: list[XY], oob_xys: set[XY]) -> int:
         for x2, y2 in xys:
             if is_rectangle_in_bounds(x1=x1, y1=y1, x2=x2, y2=y2, oob_xys=oob_xys):
                 area = (abs(x2 - x1) + 1) * (abs(y2 - y1) + 1)
-                # print(x1, y1, x2, y2, area)
                 max_area = max(max_area, area)
 
         xys.append((x1, y1))

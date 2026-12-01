@@ -20,7 +20,7 @@ class Region:
     def __init__(
         self, plots: list[Plot] | None = None, plant_type: str | None = None
     ) -> None:
-        self.plots = plots if plots else []
+        self.plots = plots or []
         self.plant_type = plant_type
 
     @classmethod

@@ -7,7 +7,7 @@ from part_2 import XY, get_green_line, get_green_xys, get_red_xys, solve
     argvalues=[
         ("7,1", 1),
         ("7,1\n11,1", 5),
-        # ("7,1\n11,1\n11,7\n9,7\n9,5\n2,5\n2,3\n7,3", 24),
+        ("7,1\n11,1\n11,7\n9,7\n9,5\n2,5\n2,3\n7,3", 24),
     ],
 )
 def test_solve(input_text: str, expected: int) -> None:
